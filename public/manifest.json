@@ -1,0 +1,9 @@
+{
+  "name": "Venue Room — Ephemeral Event Social",
+  "short_name": "Venue Room",
+  "description": "Zero-install, QR-triggered ephemeral wedding and event room with geofence entry, mutual-only contact reveal, and 48-hour auto-wipe.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0a09",
+  "theme_color": "#f59e0b"
+}
